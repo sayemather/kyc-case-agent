@@ -1,4 +1,4 @@
-# L4: an agent that investigates ambiguous identity cases
+# kyc-case-agent: an agent that investigates ambiguous identity cases
 
 A small agent that looks at one applicant, runs identity checks, and writes a case file with a recommendation (approve, decline, or more checks). A human makes the final decision.
 
