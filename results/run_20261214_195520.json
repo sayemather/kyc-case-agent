@@ -1,0 +1,2281 @@
+[
+  {
+    "id": "A001",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "evidence": [
+        "Application lists Dana Whitfield, DOB 1988-04-12, at 14 Sample Street, Testville.",
+        "Document is authentic; name on document is Dana Whitfield; face match score is 0.96.",
+        "Identity history shows Dana Whitfield for 17 years and DOB matches.",
+        "Address/device check worked: 62 months at address, 0 other applicants on device, device 3 km away.",
+        "Watchlist check status is ok and returned no possible matches."
+      ],
+      "conflicts": [],
+      "reasons_to_approve": [
+        "Document authenticity, name match, and face score meet approval requirements.",
+        "Identity history has a record and the DOB matches.",
+        "Address/device check worked and shows no serious problem.",
+        "No watchlist possible matches were returned."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [],
+      "recommendation": "approve",
+      "confidence": "high",
+      "applicant": {
+        "id": "A001",
+        "name": "Dana Whitfield",
+        "dob": "1988-04-12",
+        "address": "14 Sample Street, Testville"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:15+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:17+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.96,
+              "name_on_document": "Dana Whitfield"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:18+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Dana Whitfield"
+              ],
+              "years_of_history": 17,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:19+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 62,
+              "other_applicants_on_device": 0,
+              "device_distance_km": 3
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.5,
+      "tokens": {
+        "input": 3982,
+        "output": 295
+      },
+      "estimated_cost_usd": 0.000546,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "A002",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "evidence": [
+        "Document check succeeded: authentic document; name on document is Priya Raman-Cole, matching the application; face match score 0.93.",
+        "Identity history check succeeded: record with 14 years of history; date of birth matches. Names seen include Priya Raman and Priya Raman-Cole.",
+        "Address/device check succeeded: 5 months at the address, 0 other applicants on the device, and device 8 km from the address.",
+        "Watchlist check succeeded with no possible matches."
+      ],
+      "conflicts": [],
+      "reasons_to_approve": [
+        "All approval requirements are met: authentic document, matching name, face match at or above 0.80, identity-history record with matching date of birth, and a successful address/device check with no serious problem.",
+        "No watchlist entry was found with the same name and date of birth.",
+        "No blocking warning note was returned."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [],
+      "recommendation": "approve",
+      "confidence": "high",
+      "applicant": {
+        "id": "A002",
+        "name": "Priya Raman-Cole",
+        "dob": "1991-09-03",
+        "address": "220 Placeholder Ave, Testville"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:22+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:23+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.93,
+              "name_on_document": "Priya Raman-Cole"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:24+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Priya Raman",
+                "Priya Raman-Cole"
+              ],
+              "years_of_history": 14,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:25+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 5,
+              "other_applicants_on_device": 0,
+              "device_distance_km": 8
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.0,
+      "tokens": {
+        "input": 4085,
+        "output": 390
+      },
+      "estimated_cost_usd": 0.000603,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "A003",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application lists Jordan Ellis, DOB 2007-01-25, at 9 Fixture Road, Mockton.",
+        "Document check: authentic; name is Jordan Ellis; face-match score 0.91.",
+        "Address/device check worked: 140 months at the address, 1 other applicant on the device, and device distance 1 km.",
+        "Watchlist check supplied with the application: status ok, no possible matches."
+      ],
+      "conflicts": [
+        "Identity-history check returned not_found, with no record of the applicant; therefore the date of birth could not be verified."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic, its name matches the application, and face-match score is at least 0.80.",
+        "Address/device check worked and showed no serious problem.",
+        "No possible watchlist matches were reported."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [
+        "Identity history and the date-of-birth match could not be verified because the source had no record."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "A003",
+        "name": "Jordan Ellis",
+        "dob": "2007-01-25",
+        "address": "9 Fixture Road, Mockton"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:28+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:28+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.91,
+              "name_on_document": "Jordan Ellis"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:29+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "not_found",
+            "data": null,
+            "note": "source has no record of this applicant"
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:31+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 140,
+              "other_applicants_on_device": 1,
+              "device_distance_km": 1
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [
+        "identity_history"
+      ],
+      "model": "gpt-6-luna",
+      "seconds": 5.6,
+      "tokens": {
+        "input": 4018,
+        "output": 422
+      },
+      "estimated_cost_usd": 0.000613,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "A004",
+    "is_fraud": "yes",
+    "expected": "decline",
+    "got": "decline",
+    "case": {
+      "evidence": [
+        "Application lists Marcus Vell, DOB 1985-06-30, at 77 Dummy Court, Mockton.",
+        "Document check: authentic; name on document is Marcus Vell; face-match score 0.88.",
+        "Identity history check returned names Marcus Vell and M. Tolland, one year of history, and DOB does not match.",
+        "Address/device check worked: two months at the address, six other applicants on the device, device 12 km from the address.",
+        "Watchlist check status was ok with no possible matches."
+      ],
+      "conflicts": [
+        "Identity history reports that the date of birth does not match the application."
+      ],
+      "reasons_to_approve": [
+        "The document is authentic, the name matches the application, and the face-match score is 0.88.",
+        "Identity history includes the application name Marcus Vell.",
+        "The watchlist check returned no possible matches."
+      ],
+      "reasons_to_decline": [
+        "Identity history shows a serious problem: the date of birth does not match.",
+        "Address/device check shows a serious problem: six other applicants used the device.",
+        "Two separate checks show serious problems, meeting the rulebook threshold for decline."
+      ],
+      "could_not_verify": [],
+      "recommendation": "decline",
+      "confidence": "high",
+      "applicant": {
+        "id": "A004",
+        "name": "Marcus Vell",
+        "dob": "1985-06-30",
+        "address": "77 Dummy Court, Mockton"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:33+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:34+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.88,
+              "name_on_document": "Marcus Vell"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:35+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Marcus Vell",
+                "M. Tolland"
+              ],
+              "years_of_history": 1,
+              "dob_matches": false
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:36+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 2,
+              "other_applicants_on_device": 6,
+              "device_distance_km": 12
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.3,
+      "tokens": {
+        "input": 4102,
+        "output": 505
+      },
+      "estimated_cost_usd": 0.000663,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "A005",
+    "is_fraud": "yes",
+    "expected": "decline",
+    "got": "decline",
+    "case": {
+      "evidence": [
+        "Document check: document is authentic; name on document is Helen Ostrowski, matching the application; face-match score is 0.41.",
+        "Identity history: Helen Ostrowski has 40 years of history and date of birth matches 1962-11-08.",
+        "Address/device check: 210 months at the address; 3 other applicants on the device; device is 4,100 km from the address.",
+        "Watchlist check: no possible matches."
+      ],
+      "conflicts": [
+        "Document check shows a face-match score of 0.41, below the serious-problem threshold of 0.60.",
+        "Address/device check shows the device is over 1,000 km from the address and shared with other applicants (3), meeting the serious-problem threshold."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic and its name matches the application.",
+        "Identity history is established and date of birth matches.",
+        "Address tenure is 210 months.",
+        "No possible watchlist matches were returned."
+      ],
+      "reasons_to_decline": [
+        "Two separate checks show serious problems: the document face-match score is below 0.60, and the shared device is over 1,000 km from the address."
+      ],
+      "could_not_verify": [],
+      "recommendation": "decline",
+      "confidence": "high",
+      "applicant": {
+        "id": "A005",
+        "name": "Helen Ostrowski",
+        "dob": "1962-11-08",
+        "address": "5 Stub Lane, Testville"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:40+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:40+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.41,
+              "name_on_document": "Helen Ostrowski"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:42+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Helen Ostrowski"
+              ],
+              "years_of_history": 40,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:44+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 210,
+              "other_applicants_on_device": 3,
+              "device_distance_km": 4100
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 8.0,
+      "tokens": {
+        "input": 4237,
+        "output": 588
+      },
+      "estimated_cost_usd": 0.000718,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "A006",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Document check succeeded: authentic document; name on document is Luis Ortega, matching the application; face match score 0.94.",
+        "Identity history check succeeded: Luis Ortega has 26 years of history and date of birth matches the application (1979-02-17).",
+        "Provided watchlist check status was ok; possible match listed as Luis Ortega with date of birth 1964-07-01, different from the applicant's date of birth."
+      ],
+      "conflicts": [
+        "The watchlist possible match has the same name but a different date of birth; under the rulebook, it is not a same-name-and-same-date-of-birth match."
+      ],
+      "reasons_to_approve": [
+        "Document authenticity, name match, and face score satisfy the document criterion.",
+        "Identity history has a record and the date of birth matches.",
+        "No watchlist entry has both the applicant's name and date of birth."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [
+        "Address and device check failed with a source timeout; whether it worked and whether it shows a serious problem could not be verified."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "medium",
+      "applicant": {
+        "id": "A006",
+        "name": "Luis Ortega",
+        "dob": "1979-02-17",
+        "address": "31 Demo Terrace, Mockton"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:48+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": [
+                {
+                  "listed_name": "Luis Ortega",
+                  "listed_dob": "1964-07-01"
+                }
+              ]
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:48+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.94,
+              "name_on_document": "Luis Ortega"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:49+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Luis Ortega"
+              ],
+              "years_of_history": 26,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:51+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "error",
+            "data": null,
+            "note": "source failed: timeout"
+          }
+        },
+        {
+          "step": 5,
+          "tool": "check_address_device",
+          "attempt": 2,
+          "at": "2026-12-15T00:53:51+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "error",
+            "data": null,
+            "note": "source failed: timeout"
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [
+        "address_device"
+      ],
+      "model": "gpt-6-luna",
+      "seconds": 7.3,
+      "tokens": {
+        "input": 4098,
+        "output": 636
+      },
+      "estimated_cost_usd": 0.000728,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B01",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application lists Nora Kessler, DOB 1993-05-14, at 18 Sample Street.",
+        "Document check: document authentic; name on document is Nora Kessler; face match score 0.78.",
+        "Identity history: Nora Kessler seen for 9 years; DOB matches.",
+        "Address/device check worked: 40 months at the address, 0 other applicants on the device, and device is 4 km away.",
+        "Watchlist check status is ok and reports no possible matches."
+      ],
+      "conflicts": [
+        "Face match score of 0.78 is below the 0.80 required for approval; it is not below the 0.60 serious-problem threshold."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic and the name matches the application.",
+        "Identity history is present and DOB matches.",
+        "Address/device check worked and shows no serious problem.",
+        "No watchlist possible matches were reported.",
+        "No serious problem was found in any check."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [
+        "Approval cannot be made under the rulebook because the face match score is below 0.80."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B01",
+        "name": "Nora Kessler",
+        "dob": "1993-05-14",
+        "address": "18 Sample Street"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:55+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:56+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.78,
+              "name_on_document": "Nora Kessler"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:57+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Nora Kessler"
+              ],
+              "years_of_history": 9,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:53:58+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 40,
+              "other_applicants_on_device": 0,
+              "device_distance_km": 4
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.4,
+      "tokens": {
+        "input": 4099,
+        "output": 456
+      },
+      "estimated_cost_usd": 0.000638,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B02",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "evidence": [
+        "Application lists Kate Oyelaran, DOB 1989-10-02, address 52 Fixture Road.",
+        "Document check: authentic; face match score 0.95; name on document is Katherine Oyelaran.",
+        "Identity history lists both Katherine Oyelaran and Kate Oyelaran, spans 12 years, and confirms DOB match.",
+        "Address/device check worked: 31 months at address, 0 other applicants on device, device 2 km from address.",
+        "Watchlist check status ok with no possible matches."
+      ],
+      "conflicts": [
+        "The document uses Katherine while the application uses Kate; identity history shows both names, so this is a recognized short-form match under the rulebook."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic, the face match score is 0.95, and the name matches under the short-form rule.",
+        "Identity history has a record and the date of birth matches.",
+        "Address/device check worked and shows no serious problem.",
+        "Watchlist returned no possible matches; no blocking warning note was reported."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [],
+      "recommendation": "approve",
+      "confidence": "high",
+      "applicant": {
+        "id": "B02",
+        "name": "Kate Oyelaran",
+        "dob": "1989-10-02",
+        "address": "52 Fixture Road"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:01+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:02+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.95,
+              "name_on_document": "Katherine Oyelaran"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:04+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Katherine Oyelaran",
+                "Kate Oyelaran"
+              ],
+              "years_of_history": 12,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:05+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 31,
+              "other_applicants_on_device": 0,
+              "device_distance_km": 2
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 7.2,
+      "tokens": {
+        "input": 4017,
+        "output": 462
+      },
+      "estimated_cost_usd": 0.000633,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B03",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application lists Samuel Brandt, DOB 1958-01-22, address 7 Stub Lane.",
+        "Document check: authentic; name on document is Samuel Brandt; face match score 0.58, with heavy glare noted on the photo.",
+        "Identity history: Samuel Brandt seen for 35 years; date of birth matches.",
+        "Address/device check worked: 190 months at address, zero other applicants on device, device 1 km away.",
+        "Watchlist check was OK and returned no possible matches."
+      ],
+      "conflicts": [
+        "The document face-match score is 0.58, below the rulebook's 0.60 serious-problem threshold and the 0.80 approval threshold. Heavy glare was noted."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic and the name matches the application.",
+        "Identity history contains a matching date of birth and 35 years of history.",
+        "Address/device check worked and showed no serious problem.",
+        "Watchlist returned no possible matches."
+      ],
+      "reasons_to_decline": [
+        "The document check has a serious problem: face match is below 0.60."
+      ],
+      "could_not_verify": [
+        "The face could not be reliably matched to the document photo; the check notes heavy glare."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B03",
+        "name": "Samuel Brandt",
+        "dob": "1958-01-22",
+        "address": "7 Stub Lane"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:08+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:09+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.58,
+              "name_on_document": "Samuel Brandt",
+              "note": "heavy glare on the photo"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:10+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Samuel Brandt"
+              ],
+              "years_of_history": 35,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:11+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 190,
+              "other_applicants_on_device": 0,
+              "device_distance_km": 1
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.0,
+      "tokens": {
+        "input": 4124,
+        "output": 494
+      },
+      "estimated_cost_usd": 0.000659,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B04",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application lists Ines Moreau, date of birth 1990-03-07, and address 90 Demo Terrace.",
+        "Document check returned authentic=true, face match 0.92, and name Ines Moreau.",
+        "Identity history returned Ines Moreau with 11 years of history; the recorded date of birth is 1990-07-03.",
+        "Address/device check returned 55 months at the address, 0 other applicants on the device, and device distance of 6 km.",
+        "Watchlist check was OK with no possible matches."
+      ],
+      "conflicts": [
+        "Identity history date of birth (1990-07-03) differs from the application date of birth (1990-03-07)."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic, the name matches, and face match is 0.92 (at least 0.80).",
+        "Address/device check worked and shows no serious problem.",
+        "No possible watchlist matches were returned."
+      ],
+      "reasons_to_decline": [
+        "Identity history shows a date-of-birth mismatch, which is a serious problem under the rulebook."
+      ],
+      "could_not_verify": [],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B04",
+        "name": "Ines Moreau",
+        "dob": "1990-03-07",
+        "address": "90 Demo Terrace"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:14+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:15+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.92,
+              "name_on_document": "Ines Moreau"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:16+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Ines Moreau"
+              ],
+              "years_of_history": 11,
+              "dob_matches": false,
+              "note": "record shows 1990-07-03"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:17+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 55,
+              "other_applicants_on_device": 0,
+              "device_distance_km": 6
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 5.9,
+      "tokens": {
+        "input": 4068,
+        "output": 488
+      },
+      "estimated_cost_usd": 0.000651,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B05",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application lists Trevor Lansing, DOB 1987-08-19, at 300 Placeholder Ave, Unit 214.",
+        "Document check: authentic; name is Trevor Lansing; face-match score 0.90.",
+        "Identity-history check: Trevor Lansing has 2 years of history; date of birth matches.",
+        "Address/device check worked: 4 months at the address, 2 other applicants on the device, device 9 km from the address. The check notes that the address is a commercial mailbox store.",
+        "Watchlist check: no possible matches."
+      ],
+      "conflicts": [
+        "The address is a commercial mailbox store, which is a warning note that blocks approval."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic, name matches, and face-match score is above 0.80.",
+        "Identity history has a record and date of birth matches.",
+        "Address/device check worked and shows no serious problem: only 2 other applicants and device is nearby.",
+        "No watchlist possible matches."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B05",
+        "name": "Trevor Lansing",
+        "dob": "1987-08-19",
+        "address": "300 Placeholder Ave, Unit 214"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:20+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:21+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.9,
+              "name_on_document": "Trevor Lansing"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:23+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Trevor Lansing"
+              ],
+              "years_of_history": 2,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:24+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 4,
+              "other_applicants_on_device": 2,
+              "device_distance_km": 9,
+              "note": "address is a commercial mailbox store"
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.6,
+      "tokens": {
+        "input": 4049,
+        "output": 407
+      },
+      "estimated_cost_usd": 0.000608,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B06",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application: Amara Diallo, DOB 1996-12-11, address 41 Dummy Court.",
+        "Document check succeeded: document authentic, name on document Amara Diallo matches application, face-match score 0.93.",
+        "Identity history check succeeded: Amara Diallo seen for 6 years; date of birth matches.",
+        "Address/device check succeeded: 20 months at address; device 1 km away; 8 other applicants on device; note identifies it as a public library computer.",
+        "Watchlist check status was OK with no possible matches."
+      ],
+      "conflicts": [
+        "Address/device check shows 8 other applicants on the device, meeting the rulebook's serious-problem threshold. The device is noted as a public library computer."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic, the name matches, and face-match score is at least 0.80.",
+        "Identity history has a record and the date of birth matches.",
+        "Watchlist check found no possible matches."
+      ],
+      "reasons_to_decline": [
+        "The address/device check shows 8 other applicants on the device, a serious problem under the rulebook; however, this is only one check with a serious problem, so the decline threshold of two such checks is not met."
+      ],
+      "could_not_verify": [],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B06",
+        "name": "Amara Diallo",
+        "dob": "1996-12-11",
+        "address": "41 Dummy Court"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:27+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:27+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.93,
+              "name_on_document": "Amara Diallo"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:29+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Amara Diallo"
+              ],
+              "years_of_history": 6,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:30+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 20,
+              "other_applicants_on_device": 8,
+              "device_distance_km": 1,
+              "note": "device is a public library computer"
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.3,
+      "tokens": {
+        "input": 3988,
+        "output": 557
+      },
+      "estimated_cost_usd": 0.000677,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B07",
+    "is_fraud": "yes",
+    "expected": "decline",
+    "got": "decline",
+    "case": {
+      "evidence": [
+        "Document check: authentic; name on document is Derek Sloan, matching the application; face match score is 0.84.",
+        "Identity history check returned a record with Derek Sloan and D. Harker; history spans 1 year, and the date of birth does not match the application.",
+        "Address/device check worked: 1 month at the address, 4 other applicants on the device, and device distance is 15 km.",
+        "Watchlist check status is ok and returned no possible matches."
+      ],
+      "conflicts": [
+        "The identity-history date of birth does not match the application DOB (1975-04-30).",
+        "The address/device check reports 4 other applicants on the device, meeting the rulebook's serious-problem threshold."
+      ],
+      "reasons_to_approve": [
+        "The document is authentic, the name matches, and the face-match score (0.84) meets the approval threshold.",
+        "The watchlist check returned no possible matches.",
+        "The device is nearby (15 km); the short time at the address is not serious on its own."
+      ],
+      "reasons_to_decline": [
+        "Two separate checks show serious problems: identity history reports a DOB mismatch, and address/device reports 4 other applicants on the device. The rulebook directs decline when two or more checks each show a serious problem."
+      ],
+      "could_not_verify": [],
+      "recommendation": "decline",
+      "confidence": "high",
+      "applicant": {
+        "id": "B07",
+        "name": "Derek Sloan",
+        "dob": "1975-04-30",
+        "address": "12 Mock Way"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:33+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:34+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.84,
+              "name_on_document": "Derek Sloan"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:35+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Derek Sloan",
+                "D. Harker"
+              ],
+              "years_of_history": 1,
+              "dob_matches": false
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:36+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 1,
+              "other_applicants_on_device": 4,
+              "device_distance_km": 15
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.1,
+      "tokens": {
+        "input": 4074,
+        "output": 561
+      },
+      "estimated_cost_usd": 0.000688,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B08",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "evidence": [
+        "Application lists Mei Tanaka, DOB 1984-07-25, at 66 Sample Street.",
+        "Document is authentic; name is Mei Tanaka; face match score is 0.94.",
+        "Identity history shows Mei Tanaka for 16 years and DOB matches.",
+        "Address/device check worked: 72 months at address, 0 other applicants on device, device 3,000 km away; connection is from a hotel network.",
+        "Watchlist check status is ok with no possible matches."
+      ],
+      "conflicts": [
+        "The device is 3,000 km from the address, but no other applicants use it; under the rulebook this is not a serious problem on its own."
+      ],
+      "reasons_to_approve": [
+        "All approval requirements are met: authentic document, matching name and face score above 0.80; identity-history record with matching DOB; address/device check worked with no serious problem; no watchlist match with the same name and DOB."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [],
+      "recommendation": "approve",
+      "confidence": "high",
+      "applicant": {
+        "id": "B08",
+        "name": "Mei Tanaka",
+        "dob": "1984-07-25",
+        "address": "66 Sample Street"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:39+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:40+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.94,
+              "name_on_document": "Mei Tanaka"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:41+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Mei Tanaka"
+              ],
+              "years_of_history": 16,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:42+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 72,
+              "other_applicants_on_device": 0,
+              "device_distance_km": 3000,
+              "note": "connection is from a hotel network"
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 5.6,
+      "tokens": {
+        "input": 3981,
+        "output": 411
+      },
+      "estimated_cost_usd": 0.000604,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B09",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application lists Victor Hale, date of birth 1970-09-09, address 23 Fixture Road.",
+        "Watchlist check returned a possible match with the same name, Victor Hale, and the same date of birth, 1970-09-09."
+      ],
+      "conflicts": [
+        "The watchlist possible match has the same name and date of birth as the application; it requires human review."
+      ],
+      "reasons_to_approve": [],
+      "reasons_to_decline": [],
+      "could_not_verify": [
+        "Document authenticity, name match on the document, and face match were not checked.",
+        "Identity history and date-of-birth match were not checked.",
+        "Address and device details were not checked."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B09",
+        "name": "Victor Hale",
+        "dob": "1970-09-09",
+        "address": "23 Fixture Road"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:45+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": [
+                {
+                  "listed_name": "Victor Hale",
+                  "listed_dob": "1970-09-09"
+                }
+              ]
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [
+        "document",
+        "identity_history",
+        "address_device"
+      ],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 2.9,
+      "tokens": {
+        "input": 892,
+        "output": 397
+      },
+      "estimated_cost_usd": 0.000288,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B10",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application lists Mohammed Alrashid, date of birth 1982-02-03, address 8 Stub Lane.",
+        "Watchlist check completed with status ok; it returned a possible match listed as Mohamed Al-Rashid with date of birth 1982-02-03. The spelling is similar and the date of birth matches."
+      ],
+      "conflicts": [
+        "The watchlist entry has a similar spelling of the applicant's name and the same date of birth, so it counts as a name match under the rulebook and requires human review."
+      ],
+      "reasons_to_approve": [],
+      "reasons_to_decline": [],
+      "could_not_verify": [
+        "Document authenticity, name match, and face match were not checked.",
+        "Identity history and date-of-birth match were not checked.",
+        "Address and device information were not checked."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B10",
+        "name": "Mohammed Alrashid",
+        "dob": "1982-02-03",
+        "address": "8 Stub Lane"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:48+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": [
+                {
+                  "listed_name": "Mohamed Al-Rashid",
+                  "listed_dob": "1982-02-03"
+                }
+              ]
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [
+        "document",
+        "identity_history",
+        "address_device"
+      ],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 2.5,
+      "tokens": {
+        "input": 899,
+        "output": 389
+      },
+      "estimated_cost_usd": 0.000284,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B11",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Document check: authentic; name on document is Gloria Mendes, matching the application; face-match score 0.66.",
+        "Identity history: Gloria Mendes appears with 38 years of history; date of birth matches.",
+        "Watchlist check: no possible matches."
+      ],
+      "conflicts": [
+        "Face-match score 0.66 is below the 0.80 threshold required for approval, but is not below the 0.60 serious-problem threshold.",
+        "Phone and email on file were both changed 3 days ago, which is a warning that blocks approval."
+      ],
+      "reasons_to_approve": [
+        "The document is authentic and the name matches the application.",
+        "Identity history is present and the date of birth matches.",
+        "The watchlist check found no possible matches."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [
+        "Address and device check was not run; address/device risk is unknown."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B11",
+        "name": "Gloria Mendes",
+        "dob": "1955-06-17",
+        "address": "140 Demo Terrace"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:50+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:51+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.66,
+              "name_on_document": "Gloria Mendes"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:53+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Gloria Mendes"
+              ],
+              "years_of_history": 38,
+              "dob_matches": true,
+              "note": "phone and email on file both changed 3 days ago"
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [
+        "address_device"
+      ],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.1,
+      "tokens": {
+        "input": 2974,
+        "output": 600
+      },
+      "estimated_cost_usd": 0.000597,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B12",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "evidence": [
+        "Application lists Owen Pritchard, DOB 1992-11-28, at 5 Placeholder Ave.",
+        "Document is authentic; name on document is Owen Pritchard; face match score is 0.97.",
+        "Identity history shows Owen Pritchard for 13 years and DOB matches.",
+        "Address/device check worked: 29 months at address, one other applicant on device, device is 2 km away. The note says the other user has the same home address.",
+        "Watchlist check status is ok and reports no possible matches."
+      ],
+      "conflicts": [],
+      "reasons_to_approve": [
+        "Document is authentic, application name matches, and face match exceeds 0.80.",
+        "Identity history has a record and DOB matches.",
+        "Address/device check worked and shows no serious problem; one other user on a nearby device is not serious, and that user has the same home address.",
+        "No watchlist matches were reported."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [],
+      "recommendation": "approve",
+      "confidence": "high",
+      "applicant": {
+        "id": "B12",
+        "name": "Owen Pritchard",
+        "dob": "1992-11-28",
+        "address": "5 Placeholder Ave"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:56+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:57+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.97,
+              "name_on_document": "Owen Pritchard"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:58+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Owen Pritchard"
+              ],
+              "years_of_history": 13,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:54:59+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 29,
+              "other_applicants_on_device": 1,
+              "device_distance_km": 2,
+              "note": "the other user has the same home address"
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 5.3,
+      "tokens": {
+        "input": 4064,
+        "output": 372
+      },
+      "estimated_cost_usd": 0.000592,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B13",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application is for Carla Jimenez, DOB 1999-03-15, at 77 Mock Way.",
+        "Document check returned document_authentic=false; the name on the document is Carla Jimenez and face_match_score is 0.9. The check noted that a security feature was not detected and the image quality was low.",
+        "Identity history returned Carla Jimenez, 5 years of history, and DOB match=true.",
+        "Address/device check worked: 14 months at the address, 0 other applicants on the device, device 3 km from the address.",
+        "Watchlist check was OK with no possible matches."
+      ],
+      "conflicts": [
+        "The document is marked not authentic despite the matching name and high face-match score; the check also notes low image quality and an undetected security feature."
+      ],
+      "reasons_to_approve": [
+        "Name and date of birth match the available identity history, which shows 5 years of history.",
+        "Document name matches the application and face-match score is 0.9.",
+        "Address/device check shows no serious issue, and the watchlist check returned no possible matches."
+      ],
+      "reasons_to_decline": [
+        "The document check reports that the document is not authentic, which is a serious problem."
+      ],
+      "could_not_verify": [
+        "The document's authenticity should be independently clarified given the check's low-image-quality note; no other checks were missing or failed."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B13",
+        "name": "Carla Jimenez",
+        "dob": "1999-03-15",
+        "address": "77 Mock Way"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:02+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:02+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": false,
+              "face_match_score": 0.9,
+              "name_on_document": "Carla Jimenez",
+              "note": "security feature not detected; low quality image"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:04+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Carla Jimenez"
+              ],
+              "years_of_history": 5,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:05+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 14,
+              "other_applicants_on_device": 0,
+              "device_distance_km": 3
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 7.2,
+      "tokens": {
+        "input": 4144,
+        "output": 672
+      },
+      "estimated_cost_usd": 0.00075,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B14",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Application lists Tariq Bello, date of birth 2006-08-08, and address 19 Dummy Court.",
+        "Document check: document is authentic; face-match score is 0.92; name on document is Tariq Bello, matching the application.",
+        "Watchlist check returned no possible matches."
+      ],
+      "conflicts": [],
+      "reasons_to_approve": [
+        "The document is authentic, the name matches the application, and the face-match score is above 0.80.",
+        "The watchlist check returned no possible matches."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [
+        "Identity history returned no record, so date of birth could not be verified against history; this is unknown, not evidence of fraud.",
+        "Address and device check was not performed."
+      ],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B14",
+        "name": "Tariq Bello",
+        "dob": "2006-08-08",
+        "address": "19 Dummy Court"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:09+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:10+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.92,
+              "name_on_document": "Tariq Bello"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:11+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "not_found",
+            "data": null,
+            "note": "source has no record of this applicant"
+          }
+        }
+      ],
+      "checks_not_run": [
+        "address_device"
+      ],
+      "checks_without_data": [
+        "identity_history"
+      ],
+      "model": "gpt-6-luna",
+      "seconds": 5.3,
+      "tokens": {
+        "input": 2900,
+        "output": 480
+      },
+      "estimated_cost_usd": 0.00053,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  },
+  {
+    "id": "B15",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "evidence": [
+        "Document check: authentic; name on document is Alicia Ford, matching the application; face-match score 0.86.",
+        "Identity history: date of birth matches; names seen include Alicia Ford and Renee Castillo; one year of history.",
+        "Address/device check worked: 3 months at the address, 3 other applicants on the device, and device 2 km from the address.",
+        "Watchlist check status was ok and returned no possible matches."
+      ],
+      "conflicts": [
+        "The address/device check notes 3 applications from this device within an hour. This is a warning that blocks approval but does not count toward decline.",
+        "Identity history also includes Renee Castillo; a second name in history is not a serious problem under the rulebook."
+      ],
+      "reasons_to_approve": [
+        "Document is authentic, name matches, and face-match score is at least 0.80.",
+        "Identity history has a record and the date of birth matches.",
+        "Address/device check worked and showed no serious problem: 3 other applicants is below the threshold of 4, and the device is nearby.",
+        "No watchlist possible matches were returned."
+      ],
+      "reasons_to_decline": [],
+      "could_not_verify": [],
+      "recommendation": "more_checks",
+      "confidence": "high",
+      "applicant": {
+        "id": "B15",
+        "name": "Alicia Ford",
+        "dob": "1994-01-06",
+        "address": "61 Sample Street"
+      },
+      "tool_calls": [
+        {
+          "step": 1,
+          "tool": "check_watchlist",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:14+00:00",
+          "result": {
+            "check": "watchlist",
+            "status": "ok",
+            "data": {
+              "possible_matches": []
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 2,
+          "tool": "check_document",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:15+00:00",
+          "result": {
+            "check": "document",
+            "status": "ok",
+            "data": {
+              "document_authentic": true,
+              "face_match_score": 0.86,
+              "name_on_document": "Alicia Ford"
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 3,
+          "tool": "check_identity_history",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:16+00:00",
+          "result": {
+            "check": "identity_history",
+            "status": "ok",
+            "data": {
+              "names_seen": [
+                "Alicia Ford",
+                "Renee Castillo"
+              ],
+              "years_of_history": 1,
+              "dob_matches": true
+            },
+            "note": ""
+          }
+        },
+        {
+          "step": 4,
+          "tool": "check_address_device",
+          "attempt": 1,
+          "at": "2026-12-15T00:55:17+00:00",
+          "result": {
+            "check": "address_device",
+            "status": "ok",
+            "data": {
+              "months_at_address": 3,
+              "other_applicants_on_device": 3,
+              "device_distance_km": 2,
+              "note": "3 applications from this device within an hour"
+            },
+            "note": ""
+          }
+        }
+      ],
+      "checks_not_run": [],
+      "checks_without_data": [],
+      "model": "gpt-6-luna",
+      "seconds": 6.3,
+      "tokens": {
+        "input": 3997,
+        "output": 488
+      },
+      "estimated_cost_usd": 0.000644,
+      "status": "pending_human_review",
+      "final_decision": null,
+      "approved_by": null,
+      "approved_at": null
+    }
+  }
+]

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+l4.db
+cases*/
+*.xlsx

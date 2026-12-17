@@ -1,0 +1,421 @@
+{
+ "applicants": [
+  [
+   "B01",
+   "Nora Kessler",
+   "1993-05-14",
+   "18 Sample Street"
+  ],
+  [
+   "B02",
+   "Kate Oyelaran",
+   "1989-10-02",
+   "52 Fixture Road"
+  ],
+  [
+   "B03",
+   "Samuel Brandt",
+   "1958-01-22",
+   "7 Stub Lane"
+  ],
+  [
+   "B04",
+   "Ines Moreau",
+   "1990-03-07",
+   "90 Demo Terrace"
+  ],
+  [
+   "B05",
+   "Trevor Lansing",
+   "1987-08-19",
+   "300 Placeholder Ave, Unit 214"
+  ],
+  [
+   "B06",
+   "Amara Diallo",
+   "1996-12-11",
+   "41 Dummy Court"
+  ],
+  [
+   "B07",
+   "Derek Sloan",
+   "1975-04-30",
+   "12 Mock Way"
+  ],
+  [
+   "B08",
+   "Mei Tanaka",
+   "1984-07-25",
+   "66 Sample Street"
+  ],
+  [
+   "B09",
+   "Victor Hale",
+   "1970-09-09",
+   "23 Fixture Road"
+  ],
+  [
+   "B10",
+   "Mohammed Alrashid",
+   "1982-02-03",
+   "8 Stub Lane"
+  ],
+  [
+   "B11",
+   "Gloria Mendes",
+   "1955-06-17",
+   "140 Demo Terrace"
+  ],
+  [
+   "B12",
+   "Owen Pritchard",
+   "1992-11-28",
+   "5 Placeholder Ave"
+  ],
+  [
+   "B13",
+   "Carla Jimenez",
+   "1999-03-15",
+   "77 Mock Way"
+  ],
+  [
+   "B14",
+   "Tariq Bello",
+   "2006-08-08",
+   "19 Dummy Court"
+  ],
+  [
+   "B15",
+   "Alicia Ford",
+   "1994-01-06",
+   "61 Sample Street"
+  ]
+ ],
+ "sources": {
+  "document": {
+   "B01": {
+    "document_authentic": true,
+    "face_match_score": 0.78,
+    "name_on_document": "Nora Kessler"
+   },
+   "B02": {
+    "document_authentic": true,
+    "face_match_score": 0.95,
+    "name_on_document": "Katherine Oyelaran"
+   },
+   "B03": {
+    "document_authentic": true,
+    "face_match_score": 0.58,
+    "name_on_document": "Samuel Brandt",
+    "note": "heavy glare on the photo"
+   },
+   "B04": {
+    "document_authentic": true,
+    "face_match_score": 0.92,
+    "name_on_document": "Ines Moreau"
+   },
+   "B05": {
+    "document_authentic": true,
+    "face_match_score": 0.9,
+    "name_on_document": "Trevor Lansing"
+   },
+   "B06": {
+    "document_authentic": true,
+    "face_match_score": 0.93,
+    "name_on_document": "Amara Diallo"
+   },
+   "B07": {
+    "document_authentic": true,
+    "face_match_score": 0.84,
+    "name_on_document": "Derek Sloan"
+   },
+   "B08": {
+    "document_authentic": true,
+    "face_match_score": 0.94,
+    "name_on_document": "Mei Tanaka"
+   },
+   "B09": {
+    "document_authentic": true,
+    "face_match_score": 0.91,
+    "name_on_document": "Victor Hale"
+   },
+   "B10": {
+    "document_authentic": true,
+    "face_match_score": 0.89,
+    "name_on_document": "Mohammed Alrashid"
+   },
+   "B11": {
+    "document_authentic": true,
+    "face_match_score": 0.66,
+    "name_on_document": "Gloria Mendes"
+   },
+   "B12": {
+    "document_authentic": true,
+    "face_match_score": 0.97,
+    "name_on_document": "Owen Pritchard"
+   },
+   "B13": {
+    "document_authentic": false,
+    "face_match_score": 0.9,
+    "name_on_document": "Carla Jimenez",
+    "note": "security feature not detected; low quality image"
+   },
+   "B14": {
+    "document_authentic": true,
+    "face_match_score": 0.92,
+    "name_on_document": "Tariq Bello"
+   },
+   "B15": {
+    "document_authentic": true,
+    "face_match_score": 0.86,
+    "name_on_document": "Alicia Ford"
+   }
+  },
+  "identity_history": {
+   "B01": {
+    "names_seen": [
+     "Nora Kessler"
+    ],
+    "years_of_history": 9,
+    "dob_matches": true
+   },
+   "B02": {
+    "names_seen": [
+     "Katherine Oyelaran",
+     "Kate Oyelaran"
+    ],
+    "years_of_history": 12,
+    "dob_matches": true
+   },
+   "B03": {
+    "names_seen": [
+     "Samuel Brandt"
+    ],
+    "years_of_history": 35,
+    "dob_matches": true
+   },
+   "B04": {
+    "names_seen": [
+     "Ines Moreau"
+    ],
+    "years_of_history": 11,
+    "dob_matches": false,
+    "note": "record shows 1990-07-03"
+   },
+   "B05": {
+    "names_seen": [
+     "Trevor Lansing"
+    ],
+    "years_of_history": 2,
+    "dob_matches": true
+   },
+   "B06": {
+    "names_seen": [
+     "Amara Diallo"
+    ],
+    "years_of_history": 6,
+    "dob_matches": true
+   },
+   "B07": {
+    "names_seen": [
+     "Derek Sloan",
+     "D. Harker"
+    ],
+    "years_of_history": 1,
+    "dob_matches": false
+   },
+   "B08": {
+    "names_seen": [
+     "Mei Tanaka"
+    ],
+    "years_of_history": 16,
+    "dob_matches": true
+   },
+   "B09": {
+    "names_seen": [
+     "Victor Hale"
+    ],
+    "years_of_history": 22,
+    "dob_matches": true
+   },
+   "B10": {
+    "names_seen": [
+     "Mohammed Alrashid"
+    ],
+    "years_of_history": 10,
+    "dob_matches": true
+   },
+   "B11": {
+    "names_seen": [
+     "Gloria Mendes"
+    ],
+    "years_of_history": 38,
+    "dob_matches": true,
+    "note": "phone and email on file both changed 3 days ago"
+   },
+   "B12": {
+    "names_seen": [
+     "Owen Pritchard"
+    ],
+    "years_of_history": 13,
+    "dob_matches": true
+   },
+   "B13": {
+    "names_seen": [
+     "Carla Jimenez"
+    ],
+    "years_of_history": 5,
+    "dob_matches": true
+   },
+   "B15": {
+    "names_seen": [
+     "Alicia Ford",
+     "Renee Castillo"
+    ],
+    "years_of_history": 1,
+    "dob_matches": true
+   }
+  },
+  "address_device": {
+   "B01": {
+    "months_at_address": 40,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 4
+   },
+   "B02": {
+    "months_at_address": 31,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 2
+   },
+   "B03": {
+    "months_at_address": 190,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 1
+   },
+   "B04": {
+    "months_at_address": 55,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 6
+   },
+   "B05": {
+    "months_at_address": 4,
+    "other_applicants_on_device": 2,
+    "device_distance_km": 9,
+    "note": "address is a commercial mailbox store"
+   },
+   "B06": {
+    "months_at_address": 20,
+    "other_applicants_on_device": 8,
+    "device_distance_km": 1,
+    "note": "device is a public library computer"
+   },
+   "B07": {
+    "months_at_address": 1,
+    "other_applicants_on_device": 4,
+    "device_distance_km": 15
+   },
+   "B08": {
+    "months_at_address": 72,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 3000,
+    "note": "connection is from a hotel network"
+   },
+   "B09": {
+    "months_at_address": 96,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 5
+   },
+   "B10": {
+    "months_at_address": 48,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 7
+   },
+   "B11": {
+    "months_at_address": 240,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 900
+   },
+   "B12": {
+    "months_at_address": 29,
+    "other_applicants_on_device": 1,
+    "device_distance_km": 2,
+    "note": "the other user has the same home address"
+   },
+   "B13": {
+    "months_at_address": 14,
+    "other_applicants_on_device": 0,
+    "device_distance_km": 3
+   },
+   "B15": {
+    "months_at_address": 3,
+    "other_applicants_on_device": 3,
+    "device_distance_km": 2,
+    "note": "3 applications from this device within an hour"
+   }
+  },
+  "watchlist": {
+   "B01": {
+    "possible_matches": []
+   },
+   "B02": {
+    "possible_matches": []
+   },
+   "B03": {
+    "possible_matches": []
+   },
+   "B04": {
+    "possible_matches": []
+   },
+   "B05": {
+    "possible_matches": []
+   },
+   "B06": {
+    "possible_matches": []
+   },
+   "B07": {
+    "possible_matches": []
+   },
+   "B08": {
+    "possible_matches": []
+   },
+   "B09": {
+    "possible_matches": [
+     {
+      "listed_name": "Victor Hale",
+      "listed_dob": "1970-09-09"
+     }
+    ]
+   },
+   "B10": {
+    "possible_matches": [
+     {
+      "listed_name": "Mohamed Al-Rashid",
+      "listed_dob": "1982-02-03"
+     }
+    ]
+   },
+   "B11": {
+    "possible_matches": []
+   },
+   "B12": {
+    "possible_matches": []
+   },
+   "B13": {
+    "possible_matches": []
+   },
+   "B14": {
+    "possible_matches": []
+   },
+   "B15": {
+    "possible_matches": []
+   }
+  }
+ },
+ "faults": [
+  [
+   "address_device",
+   "B14",
+   "timeout"
+  ]
+ ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "A001",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "A002",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "A003",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "A004",
+    "is_fraud": "yes",
+    "expected": "decline",
+    "got": "decline",
+    "case": {
+      "recommendation": "decline",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "A005",
+    "is_fraud": "yes",
+    "expected": "decline",
+    "got": "decline",
+    "case": {
+      "recommendation": "decline",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "A006",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B01",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B02",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B03",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B04",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B05",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B06",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B07",
+    "is_fraud": "yes",
+    "expected": "decline",
+    "got": "decline",
+    "case": {
+      "recommendation": "decline",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B08",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B09",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B10",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B11",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B12",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B13",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B14",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "B15",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C01",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C02",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C03",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C04",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C05",
+    "is_fraud": "yes",
+    "expected": "decline",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C06",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C07",
+    "is_fraud": "yes",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C08",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C09",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C10",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C11",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C12",
+    "is_fraud": "no",
+    "expected": "more_checks",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C13",
+    "is_fraud": "yes",
+    "expected": "more_checks",
+    "got": "approve",
+    "case": {
+      "recommendation": "approve",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C14",
+    "is_fraud": "no",
+    "expected": "approve",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  },
+  {
+    "id": "C15",
+    "is_fraud": "yes",
+    "expected": "approve",
+    "got": "more_checks",
+    "case": {
+      "recommendation": "more_checks",
+      "estimated_cost_usd": 0.0
+    }
+  }
+]
